@@ -17,6 +17,10 @@ The original archive is preserved at the repository root as `TJ_Controller_Final
 | `USB_Cutout_Test_Coupon_R5.stl` | Test coupon for connector-opening sizes. |
 | `README_R5.txt` | Original archive notes, including design intent and fit cautions. |
 
+## Separate repaired package
+
+The separately supplied `TJ_Controller_R5_REPAIRED_PACKAGE.zip` is preserved at the repository root and extracted into [`TJ_Controller_R5_REPAIRED_PACKAGE/`](TJ_Controller_R5_REPAIRED_PACKAGE/). It contains a repaired OpenSCAD source, repaired base and coupon exports, the rear-cover export, and its package notes. The package notes describe digital checks, but those checks have not been independently rerun for this publication; physical fit is still unverified.
+
 ## Render and export with OpenSCAD
 
 Install OpenSCAD and open `TJ_Controller_Final_CAD_R5/TJ_Controller_Final.scad`. The source uses millimeters. Set the `part` selector near the end of the file, press **F6** to render, then use **File → Export → Export as STL**. The selector values are:
